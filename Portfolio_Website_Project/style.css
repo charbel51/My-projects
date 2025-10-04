@@ -1,0 +1,92 @@
+/**{
+    padding:0;
+    margin:0;
+}*/
+body{
+    background-color: azure;
+        background-image: url("./logo2-6\ \(2\).PNG");
+        background-position: 50%;
+        background-position-y:180px;
+        background-size: contain;
+        background-repeat: no-repeat;
+        width: 90%;
+        height: 1500px;
+}
+header{
+    text-align: center;
+    color: forestgreen;
+    position: relative;
+    background-color: rgba(19, 4, 4, 0.861);
+    font-family:'Yanone Kaffeesatz', serif;
+}
+.navbar{
+    position: sticky;
+    top: 0;
+    background-color: forestgreen;
+    padding: 0px 20px;
+    
+}
+.navbar ul{
+    display: inline-flex;
+    justify-content:space-between;
+    align-items: center;
+    padding: 0;
+    margin:0;
+    list-style: disc;
+}
+.navbar a{
+    text-decoration: underline;
+    color: black;
+    margin: 0 10px;
+    font-weight: 500;
+    padding: 5px;
+}
+.navbar a:hover{
+    color: rgb(168, 173, 13);
+
+}
+.about{
+    font-size: 40px;
+    margin: top 15px;
+    color: #fff;
+    display: inline;
+    text-align:center;
+}
+
+
+
+.project{
+    color:#fff;
+    font-size: 30px;
+    margin-left: 40px;
+}
+.project a{
+    color: #fff;
+}
+.project a:hover{
+    color: white;
+}
+#teacozy{
+   background-position-x: center;
+}
+
+.skills{
+    color: #fff;
+    font-weight: 40px;
+    font-size: 30px;
+    margin-left: 40px;
+}
+
+.imgs{
+    display: flex;
+    justify-content:start;
+}
+.imgs img{
+    width: 50px;
+    height: 50px;
+    padding: 30px;
+}
+@font-face {
+    font-family: 'Yanone Kaffeesatz';
+    src: url('fonts/YanoneKaffeesatz-VariableFont_wght.ttf') format('truetype');
+}
